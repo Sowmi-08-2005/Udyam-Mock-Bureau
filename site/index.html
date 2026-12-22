@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Udyam Mock Bureau | Enterprise Services</title>
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<div class="demo-banner">DEMONSTRATION PORTAL · Synthetic data only · Not an official Government website</div>
+<header class="top"><div class="brand"><div class="mark">U</div><div><b>UDYAM MOCK BUREAU</b><small>Enterprise Registration & Verification Demo</small></div></div>
+<nav><a href="#services">Services</a><a href="#classify">MSME Classification</a><a href="#api">API Access</a><a href="/docs">API Docs</a></nav></header>
+<section class="hero"><div class="hero-copy"><span class="eyebrow">DIGITAL MSME SERVICES · DEMO ENVIRONMENT</span><h1>Empowering enterprises.<br><em>Simplifying registration.</em></h1><p>Explore a professional demonstration of enterprise registration workflows, Udyam record verification and API integration using fictional sample data.</p><div class="actions"><a class="btn primary" href="#services">Explore services</a><a class="btn ghost" href="#api">Developer API</a></div><div class="trust"><span>✓ Synthetic records</span><span>✓ API-enabled</span><span>✓ Free demo access</span></div></div><div class="hero-card"><div class="card-head"><span>PORTAL OVERVIEW</span><span class="live">● DEMO LIVE</span></div><div class="stat"><strong>10</strong><span>Sample enterprise records</span></div><div class="stat"><strong>3</strong><span>MSME classifications</span></div><div class="stat"><strong>4</strong><span>Developer API operations</span></div><div class="notice">This portal does not submit applications to the Government of India or issue official Udyam certificates.</div></div></section>
+<main>
+<section id="services" class="section"><div class="section-title"><span class="eyebrow">PORTAL SERVICES</span><h2>Enterprise services</h2><p>Try the main workflows using the built-in synthetic records.</p></div><div class="tiles">
+<article class="tile"><div class="tile-icon">＋</div><h3>New enterprise demo</h3><p>Preview a sample registration flow using fictional enterprise details.</p><button class="text-btn" onclick="openPanel('register')">Open demo form →</button></article>
+<article class="tile"><div class="tile-icon">⌕</div><h3>Verify Udyam record</h3><p>Look up a sample Udyam number and view enterprise information.</p><button class="text-btn" onclick="openPanel('verify')">Verify a record →</button></article>
+<article class="tile"><div class="tile-icon">▤</div><h3>View sample directory</h3><p>Explore sample enterprises, business activities and classifications.</p><button class="text-btn" onclick="loadDirectory()">View records →</button></article>
+</div></section>
+<section id="classify" class="section band"><div><span class="eyebrow">MSME CLASSIFICATION</span><h2>Understand enterprise categories</h2><p>Classification thresholds effective from 1 April 2025, shown for educational demonstration.</p></div><div class="class-grid"><div><b>MICRO</b><strong>₹2.5 Cr</strong><small>Investment limit</small><strong>₹10 Cr</strong><small>Turnover limit</small></div><div><b>SMALL</b><strong>₹25 Cr</strong><small>Investment limit</small><strong>₹100 Cr</strong><small>Turnover limit</small></div><div><b>MEDIUM</b><strong>₹125 Cr</strong><small>Investment limit</small><strong>₹500 Cr</strong><small>Turnover limit</small></div></div></section>
+<section id="workspace" class="section workspace" hidden><div class="workspace-head"><div><span class="eyebrow">INTERACTIVE DEMO</span><h2 id="panelTitle">Service</h2></div><button class="close" onclick="closePanel()">Close ×</button></div><div id="panelBody"></div></section>
+<section id="directory" class="section" hidden><div class="section-title"><span class="eyebrow">SYNTHETIC DIRECTORY</span><h2>Sample enterprise records</h2></div><div id="records" class="records"></div></section>
+<section id="api" class="section api-section"><div class="api-copy"><span class="eyebrow">FOR DEVELOPERS</span><h2>Connect through the API</h2><p>Use an API key to retrieve synthetic Udyam records from your own Python application. API keys are issued by the project administrator.</p><a class="btn primary" href="/docs">View API documentation</a></div><div class="api-box"><div class="api-line"><span class="green-dot"></span> API service</div><h3>Ready for integration</h3><code>GET /api/udyam/{udyam_number}</code><code>GET /api/enterprises</code><code>GET /api/classification</code><a href="/api/health" target="_blank">Check API health ↗</a><div class="key-panel"><label for="adminToken">Administrator token</label><input id="adminToken" type="password" placeholder="Enter private admin token"><button class="btn primary" onclick="generateApiKey()">Generate API key</button><pre id="keyResult"></pre><small>Admin token stays in your browser request and must never be shared. API key is shown once.</small></div></div></section>
+</main>
+<footer><b>UDYAM MOCK BUREAU</b><span>Independent educational demo · Not affiliated with the Ministry of MSME</span><a href="https://udyamregistration.gov.in/" target="_blank" rel="noreferrer">Official Udyam portal ↗</a></footer>
+<script src="/app.js"></script>
+</body></html>
